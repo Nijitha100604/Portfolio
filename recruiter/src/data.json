@@ -1,0 +1,348 @@
+{
+  "profile": {
+    "name": "Nijitha Mol M",
+    "degreeTitle": "Undergraduate – B.E. Biomedical Engineering",
+    "bio": "I am passionate about software development and Artificial Intelligence, with skills in MERN stack development and Generative AI technologies, including LangChain, LangGraph, and RAG. I enjoy building web applications and exploring AI-driven solutions to address real-world challenges. I possess strong analytical thinking, problem-solving, and adaptability skills, with a commitment to continuous learning and developing scalable, efficient, and innovative technology solutions that deliver meaningful business value.",
+    "email": "nijitha2020@gmail.com",
+    "githubUrl": "https://github.com/Nijitha100604",
+    "linkedinUrl": "https://www.linkedin.com/in/nijitha-mol",
+    "photoUrl": "https://res.cloudinary.com/cuixfcyj/image/upload/v1792076288/Nijitha.jpg",
+    "resumeUrl": "https://drive.google.com/file/d/1ckeFztvYMREOYap4-9rsShfxiPVr5fd5/view?usp=sharing"
+  },
+  "education": [
+    {
+      "_id": "edu-ug",
+      "level": "UG",
+      "institution": "Bannari Amman Institute of Technology",
+      "degree": "Bachelor of Engineering - Biomedical Engineering",
+      "startYear": 2022,
+      "endYear": 2026,
+      "score": "9.06",
+      "scoreType": "CGPA",
+      "order": 1
+    },
+    {
+      "_id": "edu-hsc",
+      "level": "HSC",
+      "institution": "Holy Angels MHSS",
+      "degree": "Higher Secondary (HSC)",
+      "startYear": 2020,
+      "endYear": 2021,
+      "score": "94.3",
+      "scoreType": "Percentage",
+      "order": 2
+    },
+    {
+      "_id": "edu-sslc",
+      "level": "SSLC",
+      "institution": "Holy Angels MHSS",
+      "degree": "Secondary School Leaving Certificate (SSLC)",
+      "startYear": 2018,
+      "endYear": 2019,
+      "score": "95.6",
+      "scoreType": "Percentage",
+      "order": 3
+    }
+  ],
+  "skills": [
+    {
+      "_id": "AI/ML-Deep Learning",
+      "category": "AI/ML",
+      "name": "Deep Learning",
+      "order": 1
+    },
+    {
+      "_id": "AI/ML-NLP",
+      "category": "AI/ML",
+      "name": "NLP",
+      "order": 2
+    },
+    {
+      "_id": "AI/ML-Machine Learning",
+      "category": "AI/ML",
+      "name": "Machine Learning",
+      "order": 3
+    },
+    {
+      "_id": "AI/ML-Generative AI",
+      "category": "AI/ML",
+      "name": "Generative AI",
+      "order": 4
+    },
+    {
+      "_id": "AI/ML-LLM",
+      "category": "AI/ML",
+      "name": "LLM",
+      "order": 5
+    },
+    {
+      "_id": "AI/ML-RAG",
+      "category": "AI/ML",
+      "name": "RAG",
+      "order": 6
+    },
+    {
+      "_id": "AI/ML-Vectorless RAG",
+      "category": "AI/ML",
+      "name": "Vectorless RAG",
+      "order": 7
+    },
+    {
+      "_id": "AI/ML-LangChain",
+      "category": "AI/ML",
+      "name": "LangChain",
+      "order": 8
+    },
+    {
+      "_id": "AI/ML-LangGraph",
+      "category": "AI/ML",
+      "name": "LangGraph",
+      "order": 9
+    },
+    {
+      "_id": "Full-Stack-React.js",
+      "category": "Full-Stack",
+      "name": "React.js",
+      "order": 1
+    },
+    {
+      "_id": "Full-Stack-Node.js",
+      "category": "Full-Stack",
+      "name": "Node.js",
+      "order": 2
+    },
+    {
+      "_id": "Full-Stack-Express.js",
+      "category": "Full-Stack",
+      "name": "Express.js",
+      "order": 3
+    },
+    {
+      "_id": "Full-Stack-Mongoose",
+      "category": "Full-Stack",
+      "name": "Mongoose",
+      "order": 4
+    },
+    {
+      "_id": "Full-Stack-HTML",
+      "category": "Full-Stack",
+      "name": "HTML",
+      "order": 5
+    },
+    {
+      "_id": "Full-Stack-CSS",
+      "category": "Full-Stack",
+      "name": "CSS",
+      "order": 6
+    },
+    {
+      "_id": "Full-Stack-Tailwind CSS",
+      "category": "Full-Stack",
+      "name": "Tailwind CSS",
+      "order": 7
+    },
+    {
+      "_id": "Languages-Python",
+      "category": "Languages",
+      "name": "Python",
+      "order": 1
+    },
+    {
+      "_id": "Languages-Java",
+      "category": "Languages",
+      "name": "Java",
+      "order": 2
+    },
+    {
+      "_id": "Languages-JavaScript",
+      "category": "Languages",
+      "name": "JavaScript",
+      "order": 3
+    },
+    {
+      "_id": "Languages-C++",
+      "category": "Languages",
+      "name": "C++",
+      "order": 4
+    },
+    {
+      "_id": "Languages-C",
+      "category": "Languages",
+      "name": "C",
+      "order": 5
+    },
+    {
+      "_id": "Databases-MongoDB",
+      "category": "Databases",
+      "name": "MongoDB",
+      "order": 1
+    },
+    {
+      "_id": "Databases-MySQL",
+      "category": "Databases",
+      "name": "MySQL",
+      "order": 2
+    },
+    {
+      "_id": "Tools-GitHub",
+      "category": "Tools",
+      "name": "GitHub",
+      "order": 1
+    },
+    {
+      "_id": "Tools-Postman",
+      "category": "Tools",
+      "name": "Postman",
+      "order": 2
+    }
+  ],
+  "projects": [
+    {
+      "_id": "proj-digital-twin",
+      "title": "Hospital Digital Twin Dashboard",
+      "shortDescription": "A full-stack MERN application centralizing hospital operations, including patient management, staff, pharmacy, laboratory, equipment, and infrastructure, with role-based access for efficient healthcare administration.",
+      "fullDescription": "The Hospital Digital Twin Dashboard is a full-stack web application developed using React.js, Tailwind CSS, Node.js, Express.js, and MongoDB to centralize hospital operations. It integrates six modules: Patient Management, Hospital Infrastructure, Pharmacy Inventory, Equipment Management, Staff Management, and Laboratory Management. The system supports patient registration, appointment scheduling, bed allocation, inventory tracking, equipment maintenance, staff administration, and laboratory report management. RESTful APIs enable seamless communication between the frontend and backend, while Role-Based Access Control (RBAC) ensures appropriate user access. The platform aims to improve workflow efficiency, data consistency, resource management, and coordination across hospital departments.",
+      "role": "Full Stack Developer",
+      "techStack": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Tailwind CSS",
+        "RESTful APIs"
+      ],
+      "features": [
+        "Digital twin visualization of the hospital",
+        "Six integrated core hospital modules",
+        "Real-time operational monitoring",
+        "Data-driven decision support"
+      ],
+      "images": [],
+      "githubUrl": "https://github.com/Nijitha100604/Hospital-Digital-Twin-Dashboard",
+      "order": 1
+    },
+    {
+      "_id": "proj-ecg",
+      "title": "AI-Based ECG Waveform Analysis for Heart Disease Prediction with Vital Parameters",
+      "shortDescription": "Developed a portable cardiovascular monitoring kit integrating ECG, SpO₂, and temperature sensors with SVM-based anomaly detection and a real-time MERN dashboard for continuous health monitoring.",
+      "fullDescription": "The Portable Patient Monitoring Kit is an IoT-based healthcare solution designed for continuous cardiovascular monitoring and early abnormality detection. It collects real-time ECG, SpO₂, and body temperature data using wearable sensors. Support Vector Machine (SVM) algorithms analyze cardiovascular patterns to identify potential abnormalities. A real-time MERN stack dashboard visualizes ECG signals, displays monitoring parameters, and presents related diagnostic results, enabling convenient remote observation of patient health. The system aims to improve accessibility to continuous monitoring, support timely identification of potential health risks, and assist healthcare professionals in making informed decisions through real-time data visualization and AI-driven analysis.",
+      "role": "Model Trainer, Web Developer",
+      "techStack": [
+        "Python",
+        "Machine Learning",
+        "Support Vector Machine (SVM)",
+        "React.js",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "IoT Hardware",
+        "RESTful APIs",
+        "Real-Time Data Visualization",
+        "MATLAB"
+      ],
+      "features": [
+        "Detection of abnormalities in ECG waveforms",
+        "Displays diseases related to the detected abnormality",
+        "Shows the patient's vital signs",
+        "Top 53 projects in India at Circuit Digest 2024"
+      ],
+      "images": [],
+      "githubUrl": "https://github.com/Nijitha100604/AI-based-ECG-analysis-for-heart-disease-prediction-with-vital-parameters",
+      "order": 2
+    },
+    {
+      "_id": "proj-sortbin",
+      "title": "Smart Hospital Waste Segregation and Monitoring System using Machine Learning and IoT",
+      "shortDescription": "Developed a smart hospital waste management system using machine learning and IoT to automate medical waste classification, contactless segregation, bin-level monitoring, and real-time alerts through a MERN dashboard.",
+      "fullDescription": "The Smart Hospital Waste Segregation and Monitoring System is an IoT-based solution designed to automate medical waste classification, segregation, and monitoring. It uses an ESP32-CAM for image capture and an Arduino UNO R4 WiFi as the main controller. A CNN model trained using Edge Impulse classifies waste into different categories. IR, metal detection, ultrasonic sensors, and an SG90 servo motor support automated sorting and bin-level monitoring. Hazardous gas detection and waste-level alerts are transmitted through RESTful APIs to a MongoDB database. The MERN stack-based SortBin dashboard provides real-time waste classification results, bin status, monitoring data, and alerts.",
+      "role": "Full Stack Developer, Model Trainer",
+      "techStack": [
+        "React.js",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Edge Impulse",
+        "Convolutional Neural Network (CNN)",
+        "Machine Learning",
+        "UART Communication",
+        "RESTful APIs",
+        "Internet of Things (IoT)",
+        "Real-Time Dashboard"
+      ],
+      "features": [
+        "Real-time waste monitoring and reporting",
+        "CNN-based medical waste classification",
+        "Model trained and deployed with Edge Impulse",
+        "Presented at ICESC 2025"
+      ],
+      "images": [],
+      "githubUrl": "https://github.com/Nijitha100604/SortBin",
+      "order": 3
+    },
+    {
+      "_id": "proj-mira",
+      "title": "MIRA: Chatbot for a Food Delivery Website",
+      "shortDescription": "Developed MIRA, an intelligent chatbot using Dialogflow, integrated with a food delivery website and MySQL database to provide conversational interactions and access food-related information efficiently.",
+      "fullDescription": "MIRA is a chatbot developed for a food delivery website to enhance user interaction through conversational interfaces. The chatbot was built using Dialogflow, enabling it to understand user queries and provide relevant responses. It was integrated into the food delivery website to offer an interactive and user-friendly communication experience. The chatbot was also connected to a MySQL database server to retrieve and manage relevant information based on user requests. This integration combines conversational AI with database connectivity, helping streamline information access and improve the overall user experience. MIRA demonstrates the practical application of chatbot technology in online food delivery services.",
+      "role": "Web Developer, Model Trainer",
+      "techStack": [
+        "Dialogflow",
+        "MySQL",
+        "Chatbot Development",
+        "Natural Language Processing (NLP)",
+        "SQL",
+        "Web Integration",
+        "Conversational AI"
+      ],
+      "features": [
+        "Food recommendations",
+        "Order tracking",
+        "Automated customer support",
+        "Real-time conversational interaction"
+      ],
+      "images": [],
+      "githubUrl": "https://github.com/Nijitha100604/MIRA-chatbot-for-Ecommerce-website",
+      "order": 4
+    }
+  ],
+  "certifications": [
+    {
+      "_id": "cert-servicenow-csa",
+      "name": "ServiceNow Certified System Administrator (CSA)",
+      "issuer": "ServiceNow",
+      "certificateImageUrl": "https://res.cloudinary.com/cuixfcyj/image/upload/v1792074634/ServiceNowCSA_page-0001.jpg",
+      "order": 1
+    },
+    {
+      "_id": "cert-servicenow-cad",
+      "name": "ServiceNow Certified Application Developer (CAD)",
+      "issuer": "ServiceNow",
+      "certificateImageUrl": "https://res.cloudinary.com/cuixfcyj/image/upload/v1792074637/ServiceNowCAD_page-0001.jpg",
+      "order": 2
+    },
+    {
+      "_id": "cert-oracle",
+      "name": "Oracle Agentic AI Foundations Associate",
+      "issuer": "Oracle",
+      "certificateImageUrl": "https://res.cloudinary.com/cuixfcyj/image/upload/v1792074638/Oracle-eCertificate_page-0001.jpg",
+      "order": 3
+    },
+    {
+      "_id": "cert-udemy",
+      "name": "Full Stack Web Development",
+      "issuer": "Udemy",
+      "certificateImageUrl": "https://res.cloudinary.com/cuixfcyj/image/upload/v1792074649/Udemy_Certificate_page-0001.jpg",
+      "order": 4
+    },
+    {
+      "_id": "cert-nptel",
+      "name": "Fundamentals of Object-Oriented Programming",
+      "issuer": "NPTEL",
+      "certificateImageUrl": "https://res.cloudinary.com/cuixfcyj/image/upload/v1792074657/NPTEL_page-0001.jpg",
+      "order": 5
+    }
+  ],
+  "activities": []
+}

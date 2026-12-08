@@ -1,49 +1,20 @@
-import { createContext, useCallback, useContext, useEffect, useState } from "react";
-import { fetchPortfolio } from "../api/portfolio";
+import { createContext, useContext } from "react";
+import data from "../data.json";
 
 const PortfolioContext = createContext(null);
 
-const EMPTY = {
-  profile: null,
-  education: [],
-  skills: [],
-  projects: [],
-  certifications: [],
-  activities: [],
+// The content is bundled with the site, so there is nothing to load.
+// The loading, slow, error and reload values stay so the existing sections keep working.
+const value = {
+  ...data,
+  loading: false,
+  slow: false,
+  error: null,
+  reload: () => {},
 };
 
 export function PortfolioProvider({ children }) {
-  const [data, setData] = useState(EMPTY);
-  const [loading, setLoading] = useState(true);
-  const [slow, setSlow] = useState(false);
-  const [error, setError] = useState(null);
-
-  const load = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    setSlow(false);
-    // Show a "waking up" notice if the server takes more than 5 seconds.
-    const timer = setTimeout(() => setSlow(true), 5000);
-    try {
-      setData(await fetchPortfolio());
-    } catch (err) {
-      setError(err?.response?.data?.message || err?.message || "The server did not respond.");
-    } finally {
-      clearTimeout(timer);
-      setSlow(false);
-      setLoading(false);
-    }
-  }, []);
-
-  useEffect(() => {
-    load();
-  }, [load]);
-
-  return (
-    <PortfolioContext.Provider value={{ ...data, loading, slow, error, reload: load }}>
-      {children}
-    </PortfolioContext.Provider>
-  );
+  return <PortfolioContext.Provider value={value}>{children}</PortfolioContext.Provider>;
 }
 
 // eslint-disable-next-line react-refresh/only-export-components
